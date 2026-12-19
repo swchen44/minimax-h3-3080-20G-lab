@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="856" viewBox="0 0 1160 856" role="img" aria-labelledby="title desc">
+<title id="title">九個題材的單次生成時間，單位為秒</title>
+<desc id="desc">上半部為 124 幀，刻度從零到 300 秒。下半部為 362 幀，刻度從零到 1500 秒。逐次數字另列於方法頁。</desc>
+<rect width="1160" height="856" fill="#101b22" rx="14"/>
+<g font-family="system-ui,Microsoft JhengHei,PingFang TC,Noto Sans CJK TC,sans-serif" fill="#edf3f5">
+<text x="32" y="43" font-weight="700" font-size="27" fill="#ffffff" text-anchor="start">單次生成耗時</text>
+<text x="228" y="43" font-weight="500" font-size="18" fill="#b9c9ce" text-anchor="start">秒    /    每組各跑一次</text>
+<rect x="740.0" y="27" width="16.0" height="16" fill="#87dbbe" rx="3"/>
+<text x="765" y="42" font-weight="600" font-size="19" fill="#87dbbe" text-anchor="start">Tela 0.5.24</text>
+<rect x="928.0" y="27" width="16.0" height="16" fill="#f6bc7e" rx="3"/>
+<text x="953" y="42" font-weight="600" font-size="19" fill="#f6bc7e" text-anchor="start">ComfyUI 0.46.0</text>
+<text x="32" y="100" font-weight="650" font-size="20" fill="#f6f7f8" text-anchor="start">124 幀   /   5.17 秒</text>
+<text x="227.0" y="100" font-weight="500" font-size="17" fill="#b4c2cd" text-anchor="middle">0</text>
+<rect x="227.0" y="114" width="1.0" height="264" fill="#47606c" rx="0"/>
+<text x="389.2" y="100" font-weight="500" font-size="17" fill="#b4c2cd" text-anchor="middle">60</text>
+<rect x="389.2" y="114" width="1.0" height="264" fill="#263b45" rx="0"/>
+<text x="551.4" y="100" font-weight="500" font-size="17" fill="#b4c2cd" text-anchor="middle">120</text>
+<rect x="551.4" y="114" width="1.0" height="264" fill="#263b45" rx="0"/>
+<text x="713.6" y="100" font-weight="500" font-size="17" fill="#b4c2cd" text-anchor="middle">180</text>
+<rect x="713.6" y="114" width="1.0" height="264" fill="#263b45" rx="0"/>
+<text x="875.8" y="100" font-weight="500" font-size="17" fill="#b4c2cd" text-anchor="middle">240</text>
+<rect x="875.8" y="114" width="1.0" height="264" fill="#263b45" rx="0"/>
+<text x="1038.0" y="100" font-weight="500" font-size="17" fill="#b4c2cd" text-anchor="middle">300</text>
+<rect x="1038.0" y="114" width="1.0" height="264" fill="#263b45" rx="0"/>
+<text x="32" y="153" font-weight="500" font-size="20" fill="#e4ebee" text-anchor="start">狐狸</text>
+<rect x="227.0" y="128" width="262.7" height="14" fill="#87dbbe" rx="3"/>
+<text x="161" y="141" font-weight="650" font-size="16" fill="#87dbbe" text-anchor="start">T01</text>
+<text x="499.7" y="141" font-weight="620" font-size="18" fill="#87dbbe" text-anchor="start">97.2</text>
+<rect x="227.0" y="152" width="572.5" height="14" fill="#f6bc7e" rx="3"/>
+<text x="161" y="165" font-weight="650" font-size="16" fill="#f6bc7e" text-anchor="start">C01</text>
+<text x="809.5" y="165" font-weight="620" font-size="18" fill="#f6bc7e" text-anchor="start">211.8</text>
+<text x="32" y="219" font-weight="500" font-size="20" fill="#e4ebee" text-anchor="start">街拍</text>
+<rect x="227.0" y="194" width="261.1" height="14" fill="#87dbbe" rx="3"/>
+<text x="161" y="207" font-weight="650" font-size="16" fill="#87dbbe" text-anchor="start">T03</text>
+<text x="498.1" y="207" font-weight="620" font-size="18" fill="#87dbbe" text-anchor="start">96.6</text>
+<rect x="227.0" y="218" width="750.2" height="14" fill="#f6bc7e" rx="3"/>
+<text x="161" y="231" font-weight="650" font-size="16" fill="#f6bc7e" text-anchor="start">C03</text>
+<text x="987.2" y="231" font-weight="620" font-size="18" fill="#f6bc7e" text-anchor="start">277.5</text>
+<text x="32" y="285" font-weight="500" font-size="20" fill="#e4ebee" text-anchor="start">峽谷飛車</text>
+<rect x="227.0" y="260" width="305.2" height="14" fill="#87dbbe" rx="3"/>
+<text x="161" y="273" font-weight="650" font-size="16" fill="#87dbbe" text-anchor="start">T04</text>
+<text x="542.2" y="273" font-weight="620" font-size="18" fill="#87dbbe" text-anchor="start">112.9</text>
+<rect x="227.0" y="284" width="561.8" height="14" fill="#f6bc7e" rx="3"/>
+<text x="161" y="297" font-weight="650" font-size="16" fill="#f6bc7e" text-anchor="start">C04</text>
+<text x="798.8" y="297" font-weight="620" font-size="18" fill="#f6bc7e" text-anchor="start">207.8</text>
+<text x="32" y="351" font-weight="500" font-size="20" fill="#e4ebee" text-anchor="start">工程師對話</text>
+<rect x="227.0" y="326" width="305.1" height="14" fill="#87dbbe" rx="3"/>
+<text x="161" y="339" font-weight="650" font-size="16" fill="#87dbbe" text-anchor="start">T07</text>
+<text x="542.1" y="339" font-weight="620" font-size="18" fill="#87dbbe" text-anchor="start">112.9</text>
+<rect x="227.0" y="350" width="553.3" height="14" fill="#f6bc7e" rx="3"/>
+<text x="161" y="363" font-weight="650" font-size="16" fill="#f6bc7e" text-anchor="start">C07</text>
+<text x="790.3" y="363" font-weight="620" font-size="18" fill="#f6bc7e" text-anchor="start">204.7</text>
+<text x="32" y="445" font-weight="650" font-size="20" fill="#f6f7f8" text-anchor="start">362 幀   /   15.08 秒</text>
+<text x="227.0" y="445" font-weight="500" font-size="17" fill="#b4c2cd" text-anchor="middle">0</text>
+<rect x="227.0" y="459" width="1.0" height="330" fill="#47606c" rx="0"/>
+<text x="389.2" y="445" font-weight="500" font-size="17" fill="#b4c2cd" text-anchor="middle">300</text>
+<rect x="389.2" y="459" width="1.0" height="330" fill="#263b45" rx="0"/>
+<text x="551.4" y="445" font-weight="500" font-size="17" fill="#b4c2cd" text-anchor="middle">600</text>
+<rect x="551.4" y="459" width="1.0" height="330" fill="#263b45" rx="0"/>
+<text x="713.6" y="445" font-weight="500" font-size="17" fill="#b4c2cd" text-anchor="middle">900</text>
+<rect x="713.6" y="459" width="1.0" height="330" fill="#263b45" rx="0"/>
+<text x="875.8" y="445" font-weight="500" font-size="17" fill="#b4c2cd" text-anchor="middle">1200</text>
+<rect x="875.8" y="459" width="1.0" height="330" fill="#263b45" rx="0"/>
+<text x="1038.0" y="445" font-weight="500" font-size="17" fill="#b4c2cd" text-anchor="middle">1500</text>
+<rect x="1038.0" y="459" width="1.0" height="330" fill="#263b45" rx="0"/>
+<text x="32" y="498" font-weight="500" font-size="20" fill="#e4ebee" text-anchor="start">靶場</text>
+<rect x="227.0" y="473" width="202.8" height="14" fill="#87dbbe" rx="3"/>
+<text x="161" y="486" font-weight="650" font-size="16" fill="#87dbbe" text-anchor="start">T02</text>
+<text x="439.8" y="486" font-weight="620" font-size="18" fill="#87dbbe" text-anchor="start">375.1</text>
+<rect x="227.0" y="497" width="745.8" height="14" fill="#f6bc7e" rx="3"/>
+<text x="161" y="510" font-weight="650" font-size="16" fill="#f6bc7e" text-anchor="start">C02</text>
+<text x="982.8" y="510" font-weight="620" font-size="18" fill="#f6bc7e" text-anchor="start">1,379.4</text>
+<text x="32" y="564" font-weight="500" font-size="20" fill="#e4ebee" text-anchor="start">字母教學</text>
+<rect x="227.0" y="539" width="231.0" height="14" fill="#87dbbe" rx="3"/>
+<text x="161" y="552" font-weight="650" font-size="16" fill="#87dbbe" text-anchor="start">T05</text>
+<text x="468.0" y="552" font-weight="620" font-size="18" fill="#87dbbe" text-anchor="start">427.3</text>
+<rect x="227.0" y="563" width="754.0" height="14" fill="#f6bc7e" rx="3"/>
+<text x="161" y="576" font-weight="650" font-size="16" fill="#f6bc7e" text-anchor="start">C05</text>
+<text x="991.0" y="576" font-weight="620" font-size="18" fill="#f6bc7e" text-anchor="start">1,394.5</text>
+<text x="32" y="630" font-weight="500" font-size="20" fill="#e4ebee" text-anchor="start">音樂快剪</text>
+<rect x="227.0" y="605" width="212.6" height="14" fill="#87dbbe" rx="3"/>
+<text x="161" y="618" font-weight="650" font-size="16" fill="#87dbbe" text-anchor="start">T06</text>
+<text x="449.6" y="618" font-weight="620" font-size="18" fill="#87dbbe" text-anchor="start">393.3</text>
+<rect x="227.0" y="629" width="748.2" height="14" fill="#f6bc7e" rx="3"/>
+<text x="161" y="642" font-weight="650" font-size="16" fill="#f6bc7e" text-anchor="start">C06</text>
+<text x="985.2" y="642" font-weight="620" font-size="18" fill="#f6bc7e" text-anchor="start">1,383.8</text>
+<text x="32" y="696" font-weight="500" font-size="20" fill="#e4ebee" text-anchor="start">陶藝師茶歇</text>
+<rect x="227.0" y="671" width="213.1" height="14" fill="#87dbbe" rx="3"/>
+<text x="161" y="684" font-weight="650" font-size="16" fill="#87dbbe" text-anchor="start">T08</text>
+<text x="450.1" y="684" font-weight="620" font-size="18" fill="#87dbbe" text-anchor="start">394.1</text>
+<rect x="227.0" y="695" width="743.7" height="14" fill="#f6bc7e" rx="3"/>
+<text x="161" y="708" font-weight="650" font-size="16" fill="#f6bc7e" text-anchor="start">C08</text>
+<text x="980.7" y="708" font-weight="620" font-size="18" fill="#f6bc7e" text-anchor="start">1,375.5</text>
+<text x="32" y="762" font-weight="500" font-size="20" fill="#e4ebee" text-anchor="start">攝影棚笑場</text>
+<rect x="227.0" y="737" width="215.2" height="14" fill="#87dbbe" rx="3"/>
+<text x="161" y="750" font-weight="650" font-size="16" fill="#87dbbe" text-anchor="start">T09</text>
+<text x="452.2" y="750" font-weight="620" font-size="18" fill="#87dbbe" text-anchor="start">398.1</text>
+<rect x="227.0" y="761" width="743.6" height="14" fill="#f6bc7e" rx="3"/>
+<text x="161" y="774" font-weight="650" font-size="16" fill="#f6bc7e" text-anchor="start">C09</text>
+<text x="980.6" y="774" font-weight="620" font-size="18" fill="#f6bc7e" text-anchor="start">1,375.3</text>
+<text x="32" y="832" font-weight="500" font-size="17" fill="#b4c3cd" text-anchor="start">上下兩組刻度不同。量化、快取與計時邊界依工作流而異。</text>
+</g>
+</svg>

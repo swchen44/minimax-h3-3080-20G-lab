@@ -1,0 +1,636 @@
+{
+  "P01": {
+    "a": "T00",
+    "b": "T10",
+    "frame": 12,
+    "seconds": 0.5,
+    "image": "media/pairs/P01.png",
+    "subject": "街拍",
+    "engine": "Tela",
+    "question": "四步加上 Turbo",
+    "label_a": "4 步，無 LoRA",
+    "label_b": "4 步，Turbo v1.3",
+    "note": "左片背包外有第二層輪廓，路面也有大片殘影。右片外套、相機包和路面可分辨。兩片皆為 Dense、CFG 1。",
+    "diff": {
+      "lora": [
+        "none",
+        "minimax_h3_fl2v_turbo_4step_v1.3_768p_bf16.safetensors:0.0625:branch"
+      ]
+    },
+    "rgb24_sha256_a": "d9fe2b795957b90c797503e05ad6840258b4b200c11123b04ab8e8ce5289a309",
+    "rgb24_sha256_b": "e0945a46cf9b531297a2f3896ce095383b2ad924a497d0e18c6c3b257910ffe2"
+  },
+  "P02": {
+    "a": "T00",
+    "b": "T11",
+    "frame": 12,
+    "seconds": 0.5,
+    "image": "media/pairs/P02.jpg",
+    "subject": "街拍",
+    "engine": "Tela",
+    "question": "單獨增加步數",
+    "label_a": "4 步，無 LoRA",
+    "label_b": "24 步，無 LoRA",
+    "note": "右片的背包重影減少，狗坐在老人腳邊。固定 CFG 1 只測步數，這組不能代表基礎模型的最佳配方。",
+    "diff": {
+      "steps": [
+        "4",
+        "24"
+      ]
+    },
+    "rgb24_sha256_a": "d9fe2b795957b90c797503e05ad6840258b4b200c11123b04ab8e8ce5289a309",
+    "rgb24_sha256_b": "25e1d95c3f5e9da030551feef34166b5fe45bfdfad8fdf47ba781aa3cb320fc5"
+  },
+  "P03": {
+    "a": "T10",
+    "b": "T03",
+    "frame": 89,
+    "seconds": 3.708333,
+    "image": "media/pairs/P03.jpg",
+    "subject": "街拍",
+    "engine": "Tela",
+    "question": "注意力計算",
+    "label_a": "Dense",
+    "label_b": "Spark 15%，首步 Dense",
+    "note": "兩片眉眼和眼鏡可辨。DiT 從 101.33 秒降到 67.21 秒。兩次文字快取不同，總時間另列。",
+    "diff": {
+      "spark": [
+        "off",
+        "on"
+      ],
+      "spark-topk": [
+        null,
+        "0.15"
+      ]
+    },
+    "rgb24_sha256_a": "5fdf34de46189c280a856a79ce5bf30d289b512f879f7083a4ff557b095d2bbb",
+    "rgb24_sha256_b": "d5879b59d757f71a7dd6487b0099ddd888a9dc507ed1d8022bbe94c2ef6c7716"
+  },
+  "P04": {
+    "a": "T03",
+    "b": "T12",
+    "frame": 88,
+    "seconds": 3.666667,
+    "image": "media/pairs/P04.jpg",
+    "subject": "街拍",
+    "engine": "Tela",
+    "question": "延長片長",
+    "label_a": "124 幀",
+    "label_b": "362 幀",
+    "note": "在相同秒數，短片的攝影師已轉身，長片仍朝老人拍攝。延長幀數會改變動作安排和構圖。",
+    "diff": {
+      "frames": [
+        124,
+        362
+      ]
+    },
+    "rgb24_sha256_a": "fcad881e5782e2f91a649a34053e4d501d3839326092f712e1866781f82ea56f",
+    "rgb24_sha256_b": "89b5ecf8472b2a21ac3f09c42f27b73899522f923bc1cf0dc541434246376c0a"
+  },
+  "P05": {
+    "a": "T03",
+    "b": "T13",
+    "frame": 80,
+    "seconds": 3.333333,
+    "image": "media/pairs/P05.jpg",
+    "subject": "街拍",
+    "engine": "Tela",
+    "question": "對焦位置",
+    "label_a": "原提示詞",
+    "label_b": "肩後機位，對焦 LCD",
+    "note": "右片能在螢幕看到老人與狗，遠處實景同時失焦。兩個版本的機位和動作安排都改過。",
+    "diff": {
+      "prompt_sha256": [
+        "1c1f768a47fd7db3bf3402c3e52f828f3de297d6a4ef32f449c7f75cb0cbb651",
+        "b27a1e3e866a8a29223d3349105a66e10a0900cb427e2aba13c8ea8ae34d9572"
+      ]
+    },
+    "rgb24_sha256_a": "4ff44eabacea8fe1c0fef2c16709b612f9318a7abe2b8fbef995dd4aa127e3ce",
+    "rgb24_sha256_b": "ba8d9f29ed8473fc8531ceb9b6ed3415655e8f928186337fab96527bd1895010"
+  },
+  "P06": {
+    "a": "T04",
+    "b": "T14",
+    "frame": 62,
+    "seconds": 2.583333,
+    "image": "media/pairs/P06.jpg",
+    "subject": "飛車",
+    "engine": "Tela",
+    "question": "改寫運鏡",
+    "label_a": "高速甩鏡與城市",
+    "label_b": "固定距離跟拍，簡化場景",
+    "note": "右片車身和引擎可辨，近處石壁仍有速度模糊。場景和車型也改變，無法單獨估計穩定跟拍的效果。",
+    "diff": {
+      "prompt_sha256": [
+        "4a58935c5a1eecd359d7efb53abb9c6dc0043349c8b8c0607e8e7d81ce27cec7",
+        "fa3aabccafd1057363e4cba28ffffb9c40de2c1fcebaab9d054819a1b5b7284e"
+      ]
+    },
+    "rgb24_sha256_a": "cc9b200b18b73a7ebb8f2aa37f8feecdf128642396459fc9a5a389a24c39b979",
+    "rgb24_sha256_b": "a59b6e1fb7100aa2280a8eefb543b26f29ff51c975932ab69643f94cab77467a"
+  },
+  "P07": {
+    "a": "T15",
+    "b": "T01",
+    "frame": 93,
+    "seconds": 3.875,
+    "image": "media/pairs/P07.png",
+    "subject": "狐狸",
+    "engine": "Tela",
+    "question": "四步加上 Turbo",
+    "label_a": "4 步，無 LoRA",
+    "label_b": "4 步，Turbo v1.3",
+    "note": "右片耳緣、鬍鬚和溪水的亮暗分離較明顯，落葉位置也有變化。兩片皆為 Spark 15%。",
+    "diff": {
+      "lora": [
+        "none",
+        "minimax_h3_fl2v_turbo_4step_v1.3_768p_bf16.safetensors:0.0625:branch"
+      ]
+    },
+    "rgb24_sha256_a": "e005641b35c218c8191fa4606d1d0f6e3da1ee3ab600ae65271d2012b5495747",
+    "rgb24_sha256_b": "3bbd8d6bf2fb32565f8c53729c4ae78cc68e7ee5dcdb1e1415db3db06e2560ff"
+  },
+  "P08": {
+    "a": "T16",
+    "b": "T17",
+    "frame": 93,
+    "seconds": 3.875,
+    "image": "media/pairs/P08.jpg",
+    "subject": "狐狸",
+    "engine": "Tela",
+    "question": "Tela 更換 Turbo 版本",
+    "label_a": "Turbo v1.0，ComfyUI 格式",
+    "label_b": "Turbo v1.3，ComfyUI 格式",
+    "note": "左片可見更多軀幹與溪流，右片的頭部佔畫面比例較大。兩版均以強度 1.0 掛載。",
+    "diff": {
+      "lora": [
+        "minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors:1.0:branch",
+        "minimax_h3_fl2v_turbo_4step_v1.3_768p_comfyui_bf16.safetensors:1.0:branch"
+      ]
+    },
+    "rgb24_sha256_a": "e28e6028ad61d26bc7a4ab5db7fd362c6e412341212253262163a74816ba1510",
+    "rgb24_sha256_b": "3bbd8d6bf2fb32565f8c53729c4ae78cc68e7ee5dcdb1e1415db3db06e2560ff"
+  },
+  "P09": {
+    "a": "T01",
+    "b": "T17",
+    "frame": 93,
+    "seconds": 3.875,
+    "image": "media/pairs/P09.jpg",
+    "subject": "狐狸",
+    "engine": "Tela",
+    "question": "LoRA 格式校正",
+    "label_a": "v1.3 PEFT，強度 0.0625",
+    "label_b": "v1.3 ComfyUI，強度 1.0",
+    "note": "兩種格式配合各自的強度，H.264 與 AAC 串流的 SHA-256 分別相同。這兩支都由 Tela 生成。",
+    "diff": {
+      "lora": [
+        "minimax_h3_fl2v_turbo_4step_v1.3_768p_bf16.safetensors:0.0625:branch",
+        "minimax_h3_fl2v_turbo_4step_v1.3_768p_comfyui_bf16.safetensors:1.0:branch"
+      ]
+    },
+    "rgb24_sha256_a": "3bbd8d6bf2fb32565f8c53729c4ae78cc68e7ee5dcdb1e1415db3db06e2560ff",
+    "rgb24_sha256_b": "3bbd8d6bf2fb32565f8c53729c4ae78cc68e7ee5dcdb1e1415db3db06e2560ff"
+  },
+  "P10": {
+    "a": "T01",
+    "b": "T18",
+    "frame": 93,
+    "seconds": 3.875,
+    "image": "media/pairs/P10.jpg",
+    "subject": "狐狸",
+    "engine": "Tela",
+    "question": "Spark 取樣比例",
+    "label_a": "Spark 15%",
+    "label_b": "Spark 20%",
+    "note": "狐狸頭部和石頭位置相近，右上方楓葉位置不同。兩次 DiT 分別為 67.83 和 69.76 秒。",
+    "diff": {
+      "spark-topk": [
+        "0.15",
+        "0.20"
+      ]
+    },
+    "rgb24_sha256_a": "3bbd8d6bf2fb32565f8c53729c4ae78cc68e7ee5dcdb1e1415db3db06e2560ff",
+    "rgb24_sha256_b": "bd1d36df0a72bd26ac197cb3b84973db3666f677c8a9554ee112242ed7deda4c"
+  },
+  "P11": {
+    "a": "C19",
+    "b": "C20",
+    "frame": 100,
+    "seconds": 4.166667,
+    "image": "media/pairs/P11.jpg",
+    "subject": "狐狸",
+    "engine": "ComfyUI",
+    "question": "ComfyUI 更換 Turbo 版本",
+    "label_a": "Turbo v1.0",
+    "label_b": "Turbo v1.3",
+    "note": "固定 res_multistep、12/3。右片毛色和水面有整塊高光，背景紋理較少。",
+    "diff": {
+      "lora": [
+        "minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors",
+        "minimax_h3_fl2v_turbo_4step_v1.3_768p_comfyui_bf16.safetensors"
+      ]
+    },
+    "rgb24_sha256_a": "787580240194a5b4d2c746658815e7624069e2ec22c327c598cdbf1a0fbd403a",
+    "rgb24_sha256_b": "94e4b4914d6674abb6a665224404dee4eb6fe3fde35fb6b7a468e344eebc78ef"
+  },
+  "P12": {
+    "a": "C21",
+    "b": "C20",
+    "frame": 100,
+    "seconds": 4.166667,
+    "image": "media/pairs/P12.jpg",
+    "subject": "狐狸",
+    "engine": "ComfyUI",
+    "question": "固定 res_multistep",
+    "label_a": "影像 shift 6",
+    "label_b": "影像 shift 12",
+    "note": "兩片毛色都分塊，左片溪流的細小反光較多。只改 shift 仍未達到 Euler 版的質感。",
+    "diff": {
+      "shift": [
+        "6/3",
+        "installed default 12/3"
+      ]
+    },
+    "rgb24_sha256_a": "af2cc613c3f218661bdf60381ae03b07fe58f5f3ca36f0e125f90bc99a1d41ce",
+    "rgb24_sha256_b": "94e4b4914d6674abb6a665224404dee4eb6fe3fde35fb6b7a468e344eebc78ef"
+  },
+  "P13": {
+    "a": "C01",
+    "b": "C10",
+    "frame": 100,
+    "seconds": 4.166667,
+    "image": "media/pairs/P13.jpg",
+    "subject": "狐狸",
+    "engine": "ComfyUI",
+    "question": "固定 Euler",
+    "label_a": "影像 shift 6",
+    "label_b": "影像 shift 12",
+    "note": "兩邊都能看到毛髮和水面紋理，右片視線更靠近鏡頭。沒有持續的大片雙影。",
+    "diff": {
+      "shift": [
+        "6/3",
+        "installed default 12/3"
+      ]
+    },
+    "rgb24_sha256_a": "bd9533fc6fe5feb837560e6491f2ac6ecd32ee1ce267dfec466c9774e94fe6b1",
+    "rgb24_sha256_b": "a3cbe7df6ba2c83dece87ea36790f0a6689e94e5edd49247aead8398f363b88d"
+  },
+  "P14": {
+    "a": "C21",
+    "b": "C01",
+    "frame": 100,
+    "seconds": 4.166667,
+    "image": "media/pairs/P14.jpg",
+    "subject": "狐狸",
+    "engine": "ComfyUI",
+    "question": "固定 6/3 換採樣器",
+    "label_a": "res_multistep",
+    "label_b": "Euler",
+    "note": "右片毛髮有較細的明暗變化，溪面可見小波紋。左片耳朵與前腿的顏色分塊明顯。",
+    "diff": {
+      "sampler": [
+        "res_multistep",
+        "euler"
+      ]
+    },
+    "rgb24_sha256_a": "af2cc613c3f218661bdf60381ae03b07fe58f5f3ca36f0e125f90bc99a1d41ce",
+    "rgb24_sha256_b": "bd9533fc6fe5feb837560e6491f2ac6ecd32ee1ce267dfec466c9774e94fe6b1"
+  },
+  "P15": {
+    "a": "C20",
+    "b": "C10",
+    "frame": 100,
+    "seconds": 4.166667,
+    "image": "media/pairs/P15.jpg",
+    "subject": "狐狸",
+    "engine": "ComfyUI",
+    "question": "固定 12/3 換採樣器",
+    "label_a": "res_multistep",
+    "label_b": "Euler",
+    "note": "右片水面紋理和樹林陰影較連續。配合 P14 觀察，相同種子在兩組 shift 下都有類似差異。",
+    "diff": {
+      "sampler": [
+        "res_multistep",
+        "euler"
+      ]
+    },
+    "rgb24_sha256_a": "94e4b4914d6674abb6a665224404dee4eb6fe3fde35fb6b7a468e344eebc78ef",
+    "rgb24_sha256_b": "a3cbe7df6ba2c83dece87ea36790f0a6689e94e5edd49247aead8398f363b88d"
+  },
+  "P16": {
+    "a": "C11",
+    "b": "C02",
+    "frame": 152,
+    "seconds": 6.333333,
+    "image": "media/pairs/P16.png",
+    "subject": "靶場",
+    "engine": "ComfyUI",
+    "question": "種子 20261128",
+    "label_a": "影像 shift 6",
+    "label_b": "影像 shift 12",
+    "note": "左片耳罩、肩膀和手臂同時出現兩層，右片主要輪廓清楚。相同提示詞、362 幀、Euler 和 Turbo v1.3。",
+    "diff": {
+      "shift": [
+        "6/3",
+        "installed default 12/3"
+      ]
+    },
+    "rgb24_sha256_a": "1bd4f5b8c90b707f11acd00d94b8f9af5691892415ad90ef6c8bb8c0f43987ad",
+    "rgb24_sha256_b": "e30cf28a0d172cdd4cb3524d5f0bdeb456ce6735a8860c580a359ed4f9dced61"
+  },
+  "P17": {
+    "a": "C11",
+    "b": "C23",
+    "frame": 152,
+    "seconds": 6.333333,
+    "image": "media/pairs/P17.jpg",
+    "subject": "靶場",
+    "engine": "ComfyUI",
+    "question": "固定 6/3 換 LoRA",
+    "label_a": "Turbo v1.3",
+    "label_b": "Turbo v1.0",
+    "note": "右片的大片重影減少，場景改為有遮棚的靶場。攝影棚同樣換版本，卻多出兩人，見 P22。",
+    "diff": {
+      "lora": [
+        "minimax_h3_fl2v_turbo_4step_v1.3_768p_comfyui_bf16.safetensors",
+        "minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors"
+      ]
+    },
+    "rgb24_sha256_a": "1bd4f5b8c90b707f11acd00d94b8f9af5691892415ad90ef6c8bb8c0f43987ad",
+    "rgb24_sha256_b": "2bcaae36332222bec10b531c2db364b800422093eab63a251baa78ca5c9fb63b"
+  },
+  "P18": {
+    "a": "C11",
+    "b": "C24",
+    "frame": 86,
+    "seconds": 3.583333,
+    "image": "media/pairs/P18.jpg",
+    "subject": "靶場",
+    "engine": "ComfyUI",
+    "question": "固定 6/3 改片長",
+    "label_a": "362 幀",
+    "label_b": "124 幀",
+    "note": "左片肩膀和手臂疊在一起，短片沒有同樣的持續雙影。片長改變也會改變初始噪聲張量和動作時序。",
+    "diff": {
+      "frames": [
+        362,
+        124
+      ]
+    },
+    "rgb24_sha256_a": "73c09ac3a1736b7af606a26c045cff72eda240363424e1f2fd3569918658e8a9",
+    "rgb24_sha256_b": "92cace99b796cb4d46d21abde2985a53b01f895f0df9ebb58da306ad94431379"
+  },
+  "P19": {
+    "a": "C25",
+    "b": "C26",
+    "frame": 152,
+    "seconds": 6.333333,
+    "image": "media/pairs/P19.png",
+    "subject": "靶場",
+    "engine": "ComfyUI",
+    "question": "種子 20261129",
+    "label_a": "影像 shift 6",
+    "label_b": "影像 shift 12",
+    "note": "第二個種子也在左片的帽沿和手臂出現雙影。右片這些部位只有一套主要輪廓。可下載兩支原始串流核對。",
+    "diff": {
+      "shift": [
+        "6/3",
+        "installed default 12/3"
+      ]
+    },
+    "rgb24_sha256_a": "f67cf418d87a45518c288f764f3a98606c723460b438f33b63babbf612d71330",
+    "rgb24_sha256_b": "55d97e31f688a6a5c5e83abbbae97a4d6ee9bdc1e479e0f665dfd8011599fdf5"
+  },
+  "P20": {
+    "a": "C11",
+    "b": "C25",
+    "frame": 152,
+    "seconds": 6.333333,
+    "image": "media/pairs/P20.jpg",
+    "subject": "靶場",
+    "engine": "ComfyUI",
+    "question": "固定 6/3 改種子",
+    "label_a": "種子 20261128",
+    "label_b": "種子 20261129",
+    "note": "鏡頭遠近不同，兩片的手臂都有持續疊影。這次只換種子未排除問題。",
+    "diff": {
+      "seed": [
+        20261128,
+        20261129
+      ]
+    },
+    "rgb24_sha256_a": "1bd4f5b8c90b707f11acd00d94b8f9af5691892415ad90ef6c8bb8c0f43987ad",
+    "rgb24_sha256_b": "f67cf418d87a45518c288f764f3a98606c723460b438f33b63babbf612d71330"
+  },
+  "P21": {
+    "a": "C02",
+    "b": "C26",
+    "frame": 152,
+    "seconds": 6.333333,
+    "image": "media/pairs/P21.jpg",
+    "subject": "靶場",
+    "engine": "ComfyUI",
+    "question": "固定 12/3 改種子",
+    "label_a": "種子 20261128",
+    "label_b": "種子 20261129",
+    "note": "兩片都可分辨袖口和耳罩。背景、視角和人物大小因種子改變。與 P20 一起看。",
+    "diff": {
+      "seed": [
+        20261128,
+        20261129
+      ]
+    },
+    "rgb24_sha256_a": "e30cf28a0d172cdd4cb3524d5f0bdeb456ce6735a8860c580a359ed4f9dced61",
+    "rgb24_sha256_b": "55d97e31f688a6a5c5e83abbbae97a4d6ee9bdc1e479e0f665dfd8011599fdf5"
+  },
+  "P22": {
+    "a": "C18",
+    "b": "C27",
+    "frame": 152,
+    "seconds": 6.333333,
+    "image": "media/pairs/P22.jpg",
+    "subject": "攝影棚",
+    "engine": "ComfyUI",
+    "question": "固定 6/3 換 LoRA",
+    "label_a": "Turbo v1.3",
+    "label_b": "Turbo v1.0",
+    "note": "提示詞指定兩人。左片有整片重影，右片輪廓清楚，卻畫出兩位主持人和兩位來賓。",
+    "diff": {
+      "lora": [
+        "minimax_h3_fl2v_turbo_4step_v1.3_768p_comfyui_bf16.safetensors",
+        "minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors"
+      ]
+    },
+    "rgb24_sha256_a": "71af110506437d8780bed1c34ef72650fd69457ad1746882ec6b8c5a05f53eef",
+    "rgb24_sha256_b": "700dc2d2fcace75f6b88b4a61ea39e3db84c2761b56f927a3348ddd5bfda088e"
+  },
+  "P23": {
+    "a": "C03",
+    "b": "C12",
+    "frame": 62,
+    "seconds": 2.583333,
+    "image": "media/pairs/P23.jpg",
+    "subject": "街拍",
+    "engine": "ComfyUI",
+    "question": "ComfyUI 短片",
+    "label_a": "影像 shift 6",
+    "label_b": "影像 shift 12",
+    "note": "兩片中老人與狗都在焦點附近，近處攝影師略糊。這一幀看不出 12/3 有穩定優勢。",
+    "diff": {
+      "shift": [
+        "6/3",
+        "installed default 12/3"
+      ]
+    },
+    "rgb24_sha256_a": "1bce89842c5d458099679c096875f685774bf5968afd685776d0ed3e6d1c3774",
+    "rgb24_sha256_b": "b07c84a681bf0d3a65f40b8f19bae47f5c6178c69dfd806279b3bf4f3c26c474"
+  },
+  "P24": {
+    "a": "C16",
+    "b": "C07",
+    "frame": 62,
+    "seconds": 2.583333,
+    "image": "media/pairs/P24.jpg",
+    "subject": "工程師",
+    "engine": "ComfyUI",
+    "question": "桌面與手指",
+    "label_a": "影像 shift 6",
+    "label_b": "影像 shift 12",
+    "note": "左片手指和粉紅色物件混在一起，右片改善，但手指仍有不自然的連接。兩句對白在兩片均可辨。",
+    "diff": {
+      "shift": [
+        "6/3",
+        "installed default 12/3"
+      ]
+    },
+    "rgb24_sha256_a": "d085feb5c87e2fe4811aa1162e164cdc2ce2c4558424126fab3c7624af18f205",
+    "rgb24_sha256_b": "98173cacb2d8f9f91aa8738834e628718e19e5ebacfa3127c5df4721d3edee10"
+  },
+  "P25": {
+    "a": "C04",
+    "b": "C13",
+    "frame": 62,
+    "seconds": 2.583333,
+    "image": "media/pairs/P25.jpg",
+    "subject": "飛車",
+    "engine": "ComfyUI",
+    "question": "速度模糊",
+    "label_a": "影像 shift 6",
+    "label_b": "影像 shift 12",
+    "note": "兩版邊緣都沿運動方向拉長。若要車體更穩定，可參考 P06 改寫機位與場景。",
+    "diff": {
+      "shift": [
+        "6/3",
+        "installed default 12/3"
+      ]
+    },
+    "rgb24_sha256_a": "9299fe48e8dc9a8fe67d87e25933ad48d4a18a73262d1e2916ec0cd89fbe24d4",
+    "rgb24_sha256_b": "483ccbc28f1d60870e02ff70a40cfdad8cef2577ec92a4d1a1f7b24f6aab31d4"
+  },
+  "P26": {
+    "a": "C17",
+    "b": "C08",
+    "frame": 152,
+    "seconds": 6.333333,
+    "image": "media/pairs/P26.png",
+    "subject": "茶歇",
+    "engine": "ComfyUI",
+    "question": "人物靜坐時的雙影",
+    "label_a": "影像 shift 6",
+    "label_b": "影像 shift 12",
+    "note": "左片兩個人和杯子有第二層輪廓。右片主體較清楚。兩片各有 362 張相異的解碼畫面。",
+    "diff": {
+      "shift": [
+        "6/3",
+        "installed default 12/3"
+      ]
+    },
+    "rgb24_sha256_a": "466052d6d0fd6524d3509b2c49641db20a2f34827f8384398c3d307cb36144c9",
+    "rgb24_sha256_b": "2b2bfe85e643bc7cb026def62ab3cabe22615a0cf2d9c7f2046d313de0b23b6f"
+  },
+  "P27": {
+    "a": "C18",
+    "b": "C09",
+    "frame": 152,
+    "seconds": 6.333333,
+    "image": "media/pairs/P27.jpg",
+    "subject": "攝影棚",
+    "engine": "ComfyUI",
+    "question": "進場時的雙影",
+    "label_a": "影像 shift 6",
+    "label_b": "影像 shift 12",
+    "note": "右片在這一幀改善全身重疊。約 9 至 12 秒，右側演員上臂仍會多出一隻手。",
+    "diff": {
+      "shift": [
+        "6/3",
+        "installed default 12/3"
+      ]
+    },
+    "rgb24_sha256_a": "71af110506437d8780bed1c34ef72650fd69457ad1746882ec6b8c5a05f53eef",
+    "rgb24_sha256_b": "bdd2b0a78fdaf335cc4189e2a409783a5b8e7ea8e2ae0271ada94372d7dd5f88"
+  },
+  "P28": {
+    "a": "C14",
+    "b": "C05",
+    "frame": 276,
+    "seconds": 11.5,
+    "image": "media/pairs/P28.jpg",
+    "subject": "字母教學",
+    "engine": "ComfyUI",
+    "question": "字母與配圖",
+    "label_a": "影像 shift 6",
+    "label_b": "影像 shift 12",
+    "note": "此幀從 BUCK 變成 DUCK。兩片在 10.5 秒都曾寫成 DUH，結尾 D 仍配到星星。需另查完整轉場。",
+    "diff": {
+      "shift": [
+        "6/3",
+        "installed default 12/3"
+      ]
+    },
+    "rgb24_sha256_a": "2cfc5cbf698915f04032a9cd7e99abde34b2b0373fade4da65b88da685524813",
+    "rgb24_sha256_b": "ce9bb5e8d7cd494149cbbf64275d065f7e4240f4db04b623bc7376f78c0dff58"
+  },
+  "P29": {
+    "a": "C15",
+    "b": "C06",
+    "frame": 276,
+    "seconds": 11.5,
+    "image": "media/pairs/P29.jpg",
+    "subject": "音樂快剪",
+    "engine": "ComfyUI",
+    "question": "角色一致性",
+    "label_a": "影像 shift 6",
+    "label_b": "影像 shift 12",
+    "note": "髮色、服裝、視角皆不同。輸入只有文字，原提示詞的角色圖與音樂檔未提供，無法驗證對拍。",
+    "diff": {
+      "shift": [
+        "6/3",
+        "installed default 12/3"
+      ]
+    },
+    "rgb24_sha256_a": "a841a69f144242fa2e78884fc8dc9ee4e9f1636839970137c2985302a684c423",
+    "rgb24_sha256_b": "79f4dfb83b1179578c02ab15354e92a677dad175fc675943fa0a09ab3426d11c"
+  },
+  "P30": {
+    "a": "D01",
+    "b": "T01",
+    "frame": 93,
+    "seconds": 3.875,
+    "image": "media/pairs/P30.jpg",
+    "subject": "狐狸",
+    "engine": "Tela",
+    "question": "同一份 PEFT 的掛載強度",
+    "label_a": "PEFT 1.0，錯誤案例",
+    "label_b": "PEFT 0.0625，校正後",
+    "note": "同檔案、相同四步。左片全是彩色雜訊，右片可見狐狸。此強度只適用本次驗證的檔案與 Tela 版本。",
+    "diff": {
+      "lora": [
+        "minimax_h3_fl2v_turbo_4step_v1.3_768p_bf16.safetensors:1.0:branch",
+        "minimax_h3_fl2v_turbo_4step_v1.3_768p_bf16.safetensors:0.0625:branch"
+      ]
+    },
+    "rgb24_sha256_a": "77e013633e7ed7617b6963db77fa52cd3b9887d8897e8cd11d13d8b68d1debbc",
+    "rgb24_sha256_b": "3bbd8d6bf2fb32565f8c53729c4ae78cc68e7ee5dcdb1e1415db3db06e2560ff"
+  }
+}
