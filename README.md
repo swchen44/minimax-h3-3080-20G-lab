@@ -1,5 +1,7 @@
 # MiniMax H3 影片實測｜RTX 3080 20 GiB 上的 ComfyUI 與 Tela
 
+**新增 RTX 5070 Ti 16 GB 實測。** [九個題材的兩張顯卡耗時比較](docs/rtx5070ti.md)。
+
 **四步生成有殘影，先查 Turbo LoRA 和掛載強度。** ComfyUI 的 15 秒人物片仍有雙影時，可先試影像 shift 12、音訊 3。<br>
 **快速試片我選 Tela，逐節點排查與分享工作流我選 ComfyUI。** 這台機器的九組配對都是 Tela 較快，畫質則要看題材與設定。
 
