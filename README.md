@@ -1,5 +1,7 @@
 # MiniMax H3 影片實測｜RTX 3080 20 GiB 上的 ComfyUI 與 Tela
 
+**新增靶場畫質調整。** [5070 Ti 的兩個種子比較](docs/rtx5070ti-range-quality.md)顯示影像 shift 12 的抽查畫面重影較少。
+
 **新增 RTX 5070 Ti 16 GB 實測。** [九個題材的兩張顯卡耗時比較](docs/rtx5070ti.md)。
 
 **四步生成有殘影，先查 Turbo LoRA 和掛載強度。** ComfyUI 的 15 秒人物片仍有雙影時，可先試影像 shift 12、音訊 3。<br>
